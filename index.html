@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body><div class="stars"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+<div class="shooting-star"></div>
+  <!-- Navigation -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Ali Nahla</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">social</a></li>
+        <li><a href="#contact">Contact</a></li>
+          <li><a href="ali.html">🌑</a></li>
+      </ul>
+      <div class="menu-icon" id="menuIcon">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span>Ali Nahla</span></h1>
+      <p>Front-End Developer passionate about creating modern and responsive websites.</p>
+      <a href="#projects" class="btn">How to find me</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      I'm a front-end web developer who loves to craft clean and elegant interfaces. I enjoy
+      building responsive websites that deliver great user experiences across all devices.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <div class="skill-container">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+      <div class="skill">Responsive Design</div>
+    </div>
+  </section>
+
+  <!-- Projects --><div class="demo">
+  <section id="projects" class="projects">
+    <h2 style="color: #5e4637; font-size: 40px;">Social media</h2>
+    <div class="project-container">
+        <a href="https://www.instagram.com/alliiiiiyy/">
+      <div class="project-card">
+        <img src="572664376_18063687611620069_8579596965565010233_n.jpg" alt="Project 1" />
+        <h3>Instgram</h3>
+        <p> @alliiiiiyy</p>
+      </div>
+     </a>
+     <a href="https://www.facebook.com/AliAhmedNahla">
+      <div class="project-card">
+        <img src="488884617_1181315583788076_5374298258641422454_n.jpg" alt="Project 3" />
+        <h3>Facebook</h3>
+        <p>Ali Nahla</p>
+      </div>
+    </div></a>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact" >
+    <h2 style="color: #211915;">Contact Me</h2>
+    <p style="font-size: 20px; margin-bottom: 30px;">  aliahmednahla330@gmail.com</p>
+    <a href="mailto:aliahmednahla330@gmail.com" class="btn" style="color: #5e4637;">Send a Message</a>
+  </section>
+</div>
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Ali nahla. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    // Toggle menu on mobile
+    const menuIcon = document.getElementById('menuIcon');
+    const navLinks = document.getElementById('navLinks');
+
+    menuIcon.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
